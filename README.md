@@ -12,6 +12,12 @@ A command-line Student Management System developed in Python that enables users 
 - Functions
 - Loops and Conditional Statements
 
+- ## Program Output
+ [Program Output]
+ (output1.png)
+ (output2.png)
+ (output.png)
+
 ## Description
 This project demonstrates how Python can be used to manage simple data using dictionaries and menu-driven programs.
 
